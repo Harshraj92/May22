@@ -11,5 +11,12 @@ public class Swap {
         b = temp;
 
         System.out.println("After swap: a = " + a + ", b = " + b);
+        // Alternatively, you can swap without a temporary variable using arithmetic operations
+        
+        a = a + b; // a now holds the sum of a and b
+        b = a - b; // b now holds the original value of a
+        a = a - b; // a now holds the original value of b
+
+        System.out.println("After swap (without temp): a = " + a + ", b = " + b);   
     }
 }
